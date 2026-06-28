@@ -1,0 +1,21 @@
+.card {
+    margin-bottom: 20px;
+
+}
+.product-img{
+    height:500px;
+    width:100%;
+    object-fit:cover;
+}
+.btn{
+    background-color: black;
+    color:whitesmoke;
+}
+.header{
+    position:fixed;
+    top:0%;
+    width:100%;
+    z-index: index 1000;
+    border-bottom: 1px solid black;
+
+}
